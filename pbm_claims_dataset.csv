@@ -1,0 +1,121 @@
+claim_id,member_id,claim_date,drug_name,drug_cost,drug_type,specialty_flag,pa_status,pharmacy_type,days_supply
+CLM10016,M0056,1/3/2026,Atorvastatin,19.59,Generic,Non-Specialty,Not Required,Retail,30
+CLM10099,M0020,1/4/2026,Atorvastatin,12.66,Generic,Non-Specialty,Approved,Retail,30
+CLM10094,M0051,1/5/2026,Stelara,13511,Brand,Specialty,Approved,Specialty,30
+CLM10025,M0022,1/6/2026,Farxiga,554.15,Brand,Non-Specialty,Approved,Mail Order,30
+CLM10113,M0038,1/6/2026,Levothyroxine,41.94,Generic,Non-Specialty,Not Required,Retail,90
+CLM10003,M0039,1/7/2026,Farxiga,1285.04,Brand,Non-Specialty,Not Required,Retail,90
+CLM10078,M0035,1/7/2026,Omeprazole,13.68,Generic,Non-Specialty,Not Required,Mail Order,30
+CLM10011,M0015,1/9/2026,Amlodipine,19.12,Generic,Non-Specialty,Approved,Mail Order,90
+CLM10053,M0056,1/10/2026,Losartan,13.59,Generic,Non-Specialty,Approved,Retail,30
+CLM10079,M0012,1/13/2026,Trikafta,27634.98,Brand,Specialty,Approved,Specialty,30
+CLM10036,M0035,1/16/2026,Lisinopril,5.65,Generic,Non-Specialty,Not Required,Mail Order,30
+CLM10074,M0027,1/16/2026,Enbrel,6189.48,Brand,Specialty,Denied,Mail Order,30
+CLM10022,M0032,1/18/2026,Levothyroxine,8.93,Generic,Non-Specialty,Not Required,Retail,30
+CLM10042,M0023,1/18/2026,Omeprazole,44.59,Generic,Non-Specialty,Not Required,Retail,90
+CLM10108,M0030,1/19/2026,Atorvastatin,55.88,Generic,Non-Specialty,Not Required,Mail Order,90
+CLM10106,M0043,1/21/2026,Dupixent,3986.39,Brand,Specialty,Approved,Specialty,30
+CLM10005,M0025,1/25/2026,Eliquis,1494.07,Brand,Non-Specialty,Not Required,Retail,90
+CLM10067,M0050,1/28/2026,Amlodipine,6.93,Generic,Non-Specialty,Approved,Retail,30
+CLM10001,M0041,1/29/2026,Humira,6542.85,Brand,Specialty,Approved,Specialty,30
+CLM10044,M0017,1/30/2026,Omeprazole,17.45,Generic,Non-Specialty,Not Required,Retail,30
+CLM10109,M0028,1/30/2026,Vyvanse,419.01,Brand,Non-Specialty,Not Required,Retail,30
+CLM10100,M0045,2/2/2026,Metformin,16.67,Generic,Non-Specialty,Not Required,Retail,90
+CLM10040,M0026,2/3/2026,Atorvastatin,43.6,Generic,Non-Specialty,Approved,Retail,90
+CLM10004,M0052,2/10/2026,Atorvastatin,30.63,Generic,Non-Specialty,Not Required,Retail,90
+CLM10037,M0034,2/10/2026,Skyrizi,21405.37,Brand,Specialty,Approved,Specialty,30
+CLM10120,M0016,2/10/2026,Ozempic,988.06,Brand,Non-Specialty,Approved,Specialty,30
+CLM10047,M0017,2/11/2026,Lisinopril,28.95,Generic,Non-Specialty,Approved,Retail,90
+CLM10084,M0008,2/11/2026,Levothyroxine,15.68,Generic,Non-Specialty,Approved,Retail,30
+CLM10063,M0058,2/13/2026,Atorvastatin,43.85,Generic,Non-Specialty,Not Required,Mail Order,90
+CLM10061,M0048,2/14/2026,Metformin,29.53,Generic,Non-Specialty,Not Required,Retail,90
+CLM10051,M0011,2/15/2026,Omeprazole,15.59,Generic,Non-Specialty,Approved,Mail Order,30
+CLM10089,M0028,2/15/2026,Lisinopril,35.91,Generic,Non-Specialty,Not Required,Retail,90
+CLM10031,M0028,2/16/2026,Revlimid,21248.97,Brand,Specialty,Approved,Specialty,30
+CLM10101,M0022,2/17/2026,Levothyroxine,53.62,Generic,Non-Specialty,Not Required,Retail,90
+CLM10007,M0037,2/19/2026,Atorvastatin,19.24,Generic,Non-Specialty,Not Required,Mail Order,30
+CLM10012,M0021,2/24/2026,Metformin,43.57,Generic,Non-Specialty,Not Required,Retail,90
+CLM10081,M0023,2/27/2026,Metformin,15.05,Generic,Non-Specialty,Approved,Retail,30
+CLM10026,M0004,2/28/2026,Skyrizi,21438.54,Brand,Specialty,Approved,Specialty,30
+CLM10054,M0053,2/28/2026,Cosentyx,7878.93,Brand,Specialty,Approved,Specialty,30
+CLM10008,M0055,3/1/2026,Losartan,39.27,Generic,Non-Specialty,Not Required,Retail,90
+CLM10038,M0056,3/2/2026,Jardiance,561.05,Brand,Non-Specialty,Approved,Retail,30
+CLM10064,M0049,3/2/2026,Atorvastatin,21.71,Generic,Non-Specialty,Not Required,Retail,30
+CLM10072,M0019,3/2/2026,Revlimid,21286.05,Brand,Specialty,Approved,Specialty,30
+CLM10103,M0006,3/5/2026,Stelara,14015.79,Brand,Specialty,Denied,Specialty,30
+CLM10056,M0057,3/8/2026,Dupixent,3626.78,Brand,Specialty,Approved,Specialty,30
+CLM10092,M0023,3/8/2026,Eliquis,1392.95,Brand,Non-Specialty,Approved,Retail,90
+CLM10018,M0047,3/9/2026,Levothyroxine,14.62,Generic,Non-Specialty,Not Required,Retail,30
+CLM10055,M0050,3/13/2026,Eliquis,1539.25,Brand,Non-Specialty,Approved,Retail,90
+CLM10080,M0025,3/13/2026,Lisinopril,19.38,Generic,Non-Specialty,Not Required,Retail,90
+CLM10114,M0029,3/13/2026,Dupixent,4044.35,Brand,Specialty,Approved,Specialty,30
+CLM10119,M0060,3/15/2026,Trulicity,891.86,Brand,Non-Specialty,Pending,Retail,30
+CLM10021,M0052,3/20/2026,Cosentyx,8214.61,Brand,Specialty,Pending,Specialty,30
+CLM10110,M0011,3/20/2026,Metformin,28.56,Generic,Non-Specialty,Not Required,Retail,90
+CLM10024,M0046,3/21/2026,Jardiance,1385.15,Brand,Non-Specialty,Approved,Retail,90
+CLM10057,M0051,3/22/2026,Trulicity,939.34,Brand,Non-Specialty,Denied,Retail,30
+CLM10060,M0027,3/25/2026,Jardiance,1336.01,Brand,Non-Specialty,Not Required,Retail,90
+CLM10030,M0026,3/28/2026,Amlodipine,7.74,Generic,Non-Specialty,Not Required,Retail,30
+CLM10077,M0025,3/28/2026,Atorvastatin,55.25,Generic,Non-Specialty,Approved,Mail Order,90
+CLM10017,M0042,3/29/2026,Stelara,12895.39,Brand,Specialty,Approved,Specialty,30
+CLM10050,M0007,4/1/2026,Amlodipine,42.02,Generic,Non-Specialty,Approved,Retail,90
+CLM10049,M0020,4/4/2026,Omeprazole,29.98,Generic,Non-Specialty,Not Required,Retail,30
+CLM10006,M0060,4/7/2026,Skyrizi,21317.62,Brand,Specialty,Approved,Mail Order,30
+CLM10085,M0059,4/7/2026,Jardiance,490.64,Brand,Non-Specialty,Not Required,Retail,30
+CLM10104,M0034,4/8/2026,Trulicity,923.52,Brand,Non-Specialty,Denied,Retail,30
+CLM10034,M0001,4/10/2026,Trikafta,27855.75,Brand,Specialty,Approved,Specialty,30
+CLM10117,M0050,4/14/2026,Losartan,21.84,Generic,Non-Specialty,Not Required,Retail,30
+CLM10033,M0011,4/15/2026,Xarelto,618.34,Brand,Non-Specialty,Not Required,Retail,30
+CLM10115,M0023,4/15/2026,Ozempic,1064.43,Brand,Non-Specialty,Approved,Retail,30
+CLM10076,M0058,4/18/2026,Vyvanse,368.59,Brand,Non-Specialty,Approved,Retail,30
+CLM10015,M0044,4/19/2026,Metformin,29.6,Generic,Non-Specialty,Not Required,Mail Order,90
+CLM10046,M0041,4/19/2026,Losartan,10.06,Generic,Non-Specialty,Not Required,Retail,30
+CLM10087,M0035,4/20/2026,Atorvastatin,16.6,Generic,Non-Specialty,Not Required,Mail Order,30
+CLM10058,M0046,4/22/2026,Humira,6709.91,Brand,Specialty,Approved,Specialty,30
+CLM10096,M0045,4/27/2026,Revlimid,19961.08,Brand,Specialty,Approved,Specialty,30
+CLM10010,M0011,4/29/2026,Eliquis,566.38,Brand,Non-Specialty,Not Required,Mail Order,30
+CLM10091,M0016,4/29/2026,Farxiga,1308.78,Brand,Non-Specialty,Approved,Retail,90
+CLM10029,M0027,4/30/2026,Losartan,22.12,Generic,Non-Specialty,Approved,Retail,30
+CLM10028,M0016,5/2/2026,Amlodipine,6.04,Generic,Non-Specialty,Not Required,Retail,30
+CLM10095,M0024,5/2/2026,Vyvanse,361.06,Brand,Non-Specialty,Not Required,Retail,30
+CLM10027,M0043,5/5/2026,Cosentyx,8106.35,Brand,Specialty,Denied,Specialty,30
+CLM10088,M0053,5/6/2026,Stelara,14088.96,Brand,Specialty,Denied,Specialty,30
+CLM10093,M0027,5/6/2026,Vyvanse,392.87,Brand,Non-Specialty,Not Required,Retail,30
+CLM10111,M0018,5/9/2026,Vyvanse,319.65,Brand,Non-Specialty,Approved,Retail,30
+CLM10014,M0009,5/11/2026,Xarelto,617.78,Brand,Non-Specialty,Approved,Retail,30
+CLM10118,M0013,5/13/2026,Eliquis,1490.93,Brand,Non-Specialty,Approved,Retail,90
+CLM10098,M0038,5/15/2026,Metformin,15.99,Generic,Non-Specialty,Not Required,Retail,30
+CLM10020,M0050,5/16/2026,Sertraline,37.27,Generic,Non-Specialty,Not Required,Mail Order,90
+CLM10023,M0017,5/16/2026,Omeprazole,86.5,Generic,Non-Specialty,Not Required,Retail,90
+CLM10097,M0048,5/18/2026,Sertraline,11.06,Generic,Non-Specialty,Not Required,Retail,30
+CLM10002,M0048,5/20/2026,Stelara,12579.46,Brand,Specialty,Approved,Specialty,30
+CLM10048,M0010,5/20/2026,Humira,7015.51,Brand,Specialty,Approved,Specialty,30
+CLM10032,M0055,5/21/2026,Stelara,14922.49,Brand,Specialty,Denied,Specialty,30
+CLM10070,M0054,5/21/2026,Trulicity,1003.86,Brand,Non-Specialty,Denied,Retail,30
+CLM10035,M0051,5/23/2026,Atorvastatin,26.03,Generic,Non-Specialty,Approved,Retail,90
+CLM10068,M0004,5/23/2026,Keytruda,26282.31,Brand,Specialty,Denied,Specialty,30
+CLM10013,M0048,5/24/2026,Vyvanse,417.74,Brand,Non-Specialty,Approved,Retail,30
+CLM10041,M0040,5/25/2026,Levothyroxine,15.06,Generic,Non-Specialty,Not Required,Retail,30
+CLM10075,M0002,5/28/2026,Eliquis,610.27,Brand,Non-Specialty,Approved,Retail,30
+CLM10102,M0005,5/28/2026,Metformin,7.82,Generic,Non-Specialty,Not Required,Mail Order,30
+CLM10062,M0051,5/29/2026,Metformin,29.19,Generic,Non-Specialty,Not Required,Retail,90
+CLM10039,M0043,5/30/2026,Farxiga,1464.22,Brand,Non-Specialty,Not Required,Retail,90
+CLM10090,M0053,6/1/2026,Trikafta,29492.19,Brand,Specialty,Approved,Mail Order,30
+CLM10069,M0036,6/2/2026,Ozempic,1003.16,Brand,Non-Specialty,Not Required,Retail,30
+CLM10107,M0045,6/2/2026,Xarelto,517.04,Brand,Non-Specialty,Not Required,Mail Order,30
+CLM10112,M0021,6/4/2026,Keytruda,25144.62,Brand,Specialty,Approved,Mail Order,30
+CLM10065,M0031,6/6/2026,Losartan,18.2,Generic,Non-Specialty,Not Required,Retail,30
+CLM10105,M0037,6/8/2026,Skyrizi,21790.36,Brand,Specialty,Approved,Specialty,30
+CLM10059,M0022,6/9/2026,Ozempic,1029.94,Brand,Non-Specialty,Approved,Retail,30
+CLM10082,M0002,6/9/2026,Dupixent,3931.49,Brand,Specialty,Approved,Mail Order,30
+CLM10019,M0054,6/13/2026,Advair,271.4,Brand,Non-Specialty,Not Required,Retail,30
+CLM10071,M0016,6/13/2026,Revlimid,20753.5,Brand,Specialty,Approved,Specialty,30
+CLM10043,M0052,6/17/2026,Advair,380.45,Brand,Non-Specialty,Approved,Mail Order,30
+CLM10116,M0019,6/19/2026,Sertraline,15.28,Generic,Non-Specialty,Not Required,Retail,30
+CLM10009,M0014,6/21/2026,Trikafta,28827.39,Brand,Specialty,Approved,Specialty,30
+CLM10052,M0027,6/21/2026,Losartan,14.8,Generic,Non-Specialty,Not Required,Retail,30
+CLM10045,M0014,6/25/2026,Metformin,29.25,Generic,Non-Specialty,Approved,Retail,90
+CLM10073,M0025,6/27/2026,Dupixent,3644.96,Brand,Specialty,Approved,Specialty,30
+CLM10066,M0046,6/28/2026,Eliquis,1291.62,Brand,Non-Specialty,Approved,Mail Order,90
+CLM10086,M0007,6/28/2026,Amlodipine,13.76,Generic,Non-Specialty,Not Required,Retail,30
+CLM10083,M0030,6/29/2026,Keytruda,24838.95,Brand,Specialty,Approved,Specialty,30
